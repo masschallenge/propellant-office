@@ -64,6 +64,7 @@ the approved figures are unchanged.
 - The sixth theme accent is named Gray 300 and table lines Gray 100, after their Propellant tokens.
 - The foundations say where each font applies, including product screens and email.
 - The teal duotone runs from Deep teal to Bright teal, instead of Deep teal to Pale teal.
+- The unit tests and the template build run in CI on Python 3.15, and the workflow actions are pinned to their latest releases by commit SHA.
 
 ## 1.0.0 (2026-11-10)
 
